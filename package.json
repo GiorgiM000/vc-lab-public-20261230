@@ -1,1 +1,12 @@
-{"name": "lab-gh", "private": true, "scripts": {"build": "node build.cjs"}}
+{
+ "name": "lab-ci",
+ "private": true,
+ "packageManager": "npm@11.0.0",
+ "scripts": {
+  "look": "node look.cjs",
+  "build": "node build.cjs"
+ },
+ "devDependencies": {
+  "turbo": "^2.11.7"
+ }
+}
