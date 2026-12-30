@@ -1,0 +1,14 @@
+{
+  "tasks": {
+    "build": {
+      "outputs": [
+        "public/**"
+      ]
+    },
+    "test": {
+      "tags": [
+        "ci"
+      ]
+    }
+  }
+}
