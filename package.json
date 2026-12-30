@@ -1,13 +1,1 @@
-{
-  "name": "vc-lab",
-  "private": true,
-  "version": "0.0.1",
-  "packageManager": "npm@10.9.0",
-  "scripts": {
-    "build": "mkdir -p public && echo \"made-up test page\" > public/index.html",
-    "test": "echo test-ok"
-  },
-  "devDependencies": {
-    "turbo": "2.11.17"
-  }
-}
+{"name": "lab-gh", "private": true, "scripts": {"build": "node build.cjs"}}
