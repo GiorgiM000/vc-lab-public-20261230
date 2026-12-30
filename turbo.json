@@ -1,14 +1,14 @@
 {
-  "tasks": {
-    "build": {
-      "outputs": [
-        "public/**"
-      ]
-    },
-    "test": {
-      "tags": [
-        "ci"
-      ]
-    }
+ "$schema": "https://turborepo.dev/schema.json",
+ "tasks": {
+  "look": {
+   "tags": [
+    "ci"
+   ],
+   "cache": false,
+   "passThroughEnv": [
+    "*"
+   ]
   }
+ }
 }
